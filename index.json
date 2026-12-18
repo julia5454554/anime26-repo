@@ -1,5 +1,23 @@
 [
   {
+    "name": "Aniyomi: Animes Brasil",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.animesbrasil",
+    "apk": "aniyomi-pt.animesbrasil-v14.1.apk",
+    "lang": "pt-BR",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Animes Brasil",
+        "lang": "pt-BR",
+        "id": "6958094273855102158",
+        "baseUrl": "https://animesbrasil.me",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Animes Hentai",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.animeshentai",
     "apk": "aniyomi-pt.animeshentai-v14.2.apk",
