@@ -18,6 +18,24 @@
     ]
   },
   {
+    "name": "Aniyomi: Animes Digital",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.animesdigital",
+    "apk": "aniyomi-pt.animesdigital-v14.12.apk",
+    "lang": "pt-BR",
+    "code": 12,
+    "version": "14.12",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Animes Digital",
+        "lang": "pt-BR",
+        "id": "833647487385741126",
+        "baseUrl": "https://animesdigital.org",
+        "versionId": 12
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Animes Hentai",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.animeshentai",
     "apk": "aniyomi-pt.animeshentai-v14.2.apk",
