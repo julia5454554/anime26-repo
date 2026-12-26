@@ -54,6 +54,24 @@
     ]
   },
   {
+    "name": "Aniyomi: Animes Hentai TV",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.animeshentaitv",
+    "apk": "aniyomi-pt.animeshentaitv-v14.1.apk",
+    "lang": "pt-BR",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 1,
+    "sources": [
+      {
+        "name": "Animes Hentai TV",
+        "lang": "pt-BR",
+        "id": "8064073320992425624",
+        "baseUrl": "https://animeshentai.tv",
+        "versionId": 1
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: CosplayTele",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.cosplaytele",
     "apk": "aniyomi-pt.cosplaytele-v14.1.apk",
